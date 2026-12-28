@@ -1,0 +1,509 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Your Trip | ORIVANA</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/booking.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="booking-page">
+
+    <!-- NAVBAR -->
+    <header class="booking-navbar">
+
+        <a href="index.html" class="booking-logo">
+            ORIVANA
+            <span>TRAVEL & TOURISM</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="package.html">Packages</a>
+            <a href="booking.html" class="active">Booking</a>
+        </nav>
+
+        <a href="package.html" class="navbar-book-link">
+            EXPLORE TRIPS
+        </a>
+
+    </header>
+
+
+    <!-- BOOKING HERO -->
+    <section class="booking-hero">
+
+        <div class="booking-hero-overlay"></div>
+
+        <div class="booking-hero-content">
+
+            <span>YOUR NEXT ADVENTURE STARTS HERE</span>
+
+            <h1>Let's Plan Your <br><em>Perfect Journey.</em></h1>
+
+            <p>
+                Your dream destination is waiting.
+                Complete your booking details and let us take care of the journey.
+            </p>
+
+            <div class="booking-hero-line"></div>
+
+            <small>TRAVEL BEYOND THE ORDINARY</small>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOOKING CONTENT -->
+    <main class="booking-main">
+
+        <div class="booking-heading">
+
+            <span>RESERVE YOUR EXPERIENCE</span>
+
+            <h2>Plan Your <em>Escape</em></h2>
+
+            <p>
+                Tell us a little about your trip and we will help you
+                prepare an unforgettable travel experience.
+            </p>
+
+        </div>
+
+
+        <div class="booking-layout">
+
+            <!-- BOOKING FORM -->
+            <section class="booking-form-card">
+
+                <div class="form-card-heading">
+
+                    <div>
+                        <span>01 — YOUR INFORMATION</span>
+                        <h3>Traveler Details</h3>
+                    </div>
+
+                    <div class="form-heading-icon">✈</div>
+
+                </div>
+
+
+                <!-- Connected to PHP -->
+                <form id="bookingForm" action="booking.php" method="POST">
+
+                    <!-- PERSONAL INFORMATION -->
+                    <div class="booking-form-section">
+
+                        <h4>Personal Information</h4>
+
+                        <div class="booking-input-grid">
+
+                            <div class="booking-field">
+
+                                <label for="fullName">Full Name *</label>
+
+                                <input
+                                    type="text"
+                                    id="fullName"
+                                    name="fullName"
+                                    placeholder="Enter your full name"
+                                    required
+                                    minlength="3"
+                                >
+
+                            </div>
+
+
+                            <div class="booking-field">
+
+                                <label for="email">Email Address *</label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="example@email.com"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="booking-field">
+
+                                <label for="phone">Phone Number *</label>
+
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    placeholder="+970 000 000 000"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="booking-field">
+
+                                <label for="nationality">Nationality</label>
+
+                                <input
+                                    type="text"
+                                    id="nationality"
+                                    name="nationality"
+                                    placeholder="Your nationality"
+                                >
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- TRIP INFORMATION -->
+                    <div class="booking-form-section">
+
+                        <h4>Your Trip Information</h4>
+
+                        <div class="booking-input-grid">
+
+                            <div class="booking-field full-width">
+
+                                <label for="destination">
+                                    Selected Destination *
+                                </label>
+
+                                <select
+                                    id="destination"
+                                    name="destination"
+                                    required
+                                >
+
+                                    <option value="">
+                                        Choose your destination
+                                    </option>
+
+                                    <optgroup label="Africa">
+                                        <option value="Marrakech">Marrakech</option>
+                                        <option value="Cairo">Cairo</option>
+                                        <option value="Cape Town">Cape Town</option>
+                                    </optgroup>
+
+                                    <optgroup label="Asia">
+                                        <option value="Bali">Bali</option>
+                                        <option value="Kyoto">Kyoto</option>
+                                        <option value="Bangkok">Bangkok</option>
+                                    </optgroup>
+
+                                    <optgroup label="Europe">
+                                        <option value="Santorini">Santorini</option>
+                                        <option value="Rome">Rome</option>
+                                        <option value="Paris">Paris</option>
+                                    </optgroup>
+
+                                    <optgroup label="North America">
+                                        <option value="New York">New York</option>
+                                        <option value="Banff">Banff</option>
+                                        <option value="Cancun">Cancun</option>
+                                    </optgroup>
+
+                                    <optgroup label="Middle East">
+                                        <option value="Petra">Petra</option>
+                                        <option value="Dubai">Dubai</option>
+                                        <option value="Istanbul">Istanbul</option>
+                                    </optgroup>
+
+                                    <optgroup label="Indian Ocean">
+                                        <option value="Maldives">Maldives</option>
+                                        <option value="Mauritius">Mauritius</option>
+                                        <option value="Seychelles">Seychelles</option>
+                                    </optgroup>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="booking-field">
+
+                                <label for="departureDate">
+                                    Departure Date *
+                                </label>
+
+                                <input
+                                    type="date"
+                                    id="departureDate"
+                                    name="departureDate"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="booking-field">
+
+                                <label for="returnDate">
+                                    Return Date *
+                                </label>
+
+                                <input
+                                    type="date"
+                                    id="returnDate"
+                                    name="returnDate"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="booking-field">
+
+                                <label for="travelers">
+                                    Number of Travelers *
+                                </label>
+
+                                <select id="travelers" name="travelers" required>
+
+                                    <option value="1">1 Traveler</option>
+                                    <option value="2" selected>2 Travelers</option>
+                                    <option value="3">3 Travelers</option>
+                                    <option value="4">4 Travelers</option>
+                                    <option value="5">5 Travelers</option>
+                                    <option value="6">6 Travelers</option>
+                                    <option value="7">7 Travelers</option>
+                                    <option value="8">8 Travelers</option>
+                                    <option value="9">9 Travelers</option>
+                                    <option value="10">10 Travelers</option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="booking-field">
+
+                                <label for="travelClass">
+                                    Travel Class
+                                </label>
+
+                                <select id="travelClass" name="travelClass">
+
+                                    <option value="Economy">Economy</option>
+                                    <option value="Business">Business</option>
+                                    <option value="First Class">First Class</option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- EXTRA DETAILS -->
+                    <div class="booking-form-section">
+
+                        <h4>Additional Requests</h4>
+
+                        <div class="booking-field">
+
+                            <label for="requests">
+                                Special Requests
+                            </label>
+
+                            <textarea
+                                id="requests"
+                                name="requests"
+                                rows="5"
+                                placeholder="Tell us about any special requirements, preferences or questions..."
+                            ></textarea>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- TERMS -->
+                    <div class="booking-terms">
+
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            required
+                        >
+
+                        <label for="terms">
+                            I agree to the booking information and understand
+                            that this request is subject to confirmation.
+                        </label>
+
+                    </div>
+
+
+                    <button type="submit" class="booking-submit-btn">
+
+                        <span>SUBMIT BOOKING REQUEST</span>
+
+                        <span>→</span>
+
+                    </button>
+
+                    <p class="booking-form-note">
+                        * Required fields. Submitting this form sends a booking
+                        request for this university project.
+                    </p>
+
+                </form>
+
+            </section>
+
+
+            <!-- BOOKING SUMMARY -->
+            <aside class="booking-summary">
+
+                <div class="summary-image">
+
+                    <div class="summary-image-overlay"></div>
+
+                    <div class="summary-image-text">
+                        <span>YOUR NEXT DESTINATION</span>
+                        <h3 id="summaryDestination">Your Dream Trip</h3>
+                    </div>
+
+                </div>
+
+
+                <div class="summary-content">
+
+                    <span class="summary-label">YOUR BOOKING SUMMARY</span>
+
+                    <h3>Trip Overview</h3>
+
+
+                    <div class="summary-row">
+
+                        <span>Destination</span>
+                        <strong id="summaryName">Not selected</strong>
+
+                    </div>
+
+
+                    <div class="summary-row">
+
+                        <span>Duration</span>
+                        <strong id="summaryDuration">Select dates</strong>
+
+                    </div>
+
+
+                    <div class="summary-row">
+
+                        <span>Travelers</span>
+                        <strong id="summaryTravelers">2 Travelers</strong>
+
+                    </div>
+
+
+                    <div class="summary-row">
+
+                        <span>Travel Class</span>
+                        <strong id="summaryClass">Economy</strong>
+
+                    </div>
+
+
+                    <div class="summary-price">
+
+                        <span>PACKAGE PRICE</span>
+
+                        <strong id="summaryPrice">Contact for price</strong>
+
+                        <small>
+                            Final price will be confirmed by the travel team.
+                        </small>
+
+                    </div>
+
+
+                    <div class="summary-note">
+
+                        <span>✦</span>
+
+                        <p>
+                            Every great journey begins with a simple step.
+                            Send your request and start planning your adventure.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+    <!-- SUCCESS MESSAGE -->
+    <div class="booking-success" id="bookingSuccess">
+
+        <div class="success-box">
+
+            <div class="success-icon">✓</div>
+
+            <span>ORIVANA TRAVEL & TOURISM</span>
+
+            <h2>Request Submitted!</h2>
+
+            <p>
+                Your booking request has been saved successfully.
+                Thank you for choosing ORIVANA.
+            </p>
+
+            <button type="button" id="closeSuccess">
+                BACK TO WEBSITE
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="booking-footer">
+
+        <a href="index.html" class="booking-logo">
+            ORIVANA
+            <span>TRAVEL & TOURISM</span>
+        </a>
+
+        <p>
+            Discover the world. Experience the extraordinary.
+        </p>
+
+        <span>© <span id="bookingYear"></span> ORIVANA. All Rights Reserved.</span>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+    <script src="js/booking.js"></script>
+
+</body>
+</html>

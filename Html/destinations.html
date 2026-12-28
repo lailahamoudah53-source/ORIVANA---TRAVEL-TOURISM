@@ -1,0 +1,393 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ORIVANA | Explore Destinations</title>
+
+    <meta name="description"
+        content="Explore extraordinary destinations around the world with ORIVANA Travel & Tourism.">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="css/destinations.css">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="main-header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                ORIVANA
+                <span>TRAVEL & TOURISM</span>
+            </a>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="destinations.html" class="active">
+                    Destinations
+                </a></li>
+
+                <li><a href="package.html">Packages</a></li>
+
+                <li><a href="booking.html">Booking</a></li>
+
+            </ul>
+
+            <a href="booking.html" class="nav-button">
+                Book Your Trip
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= DESTINATIONS MAIN ================= -->
+
+    <main class="destinations-page">
+
+        <!-- Background Image -->
+
+        <div class="destinations-hero-background">
+
+            <img src="images/ocean-background.png"
+                 alt="Beautiful tropical ocean">
+
+        </div>
+
+
+        <!-- Background Overlay -->
+
+        <div class="destinations-hero-overlay"></div>
+
+
+        <!-- ================= INTRODUCTION ================= -->
+
+        <section class="destinations-intro">
+
+            <span class="destinations-subtitle">
+                DISCOVER OUR WORLD
+            </span>
+
+            <h1>
+                Explore <span>Destinations</span>
+            </h1>
+
+            <p>
+                From breathtaking landscapes to vibrant cultures,
+                find your next adventure with ORIVANA.
+            </p>
+
+
+            <!-- Search -->
+
+            <div class="destination-search">
+
+                <input
+                    type="search"
+                    id="destinationSearch"
+                    placeholder="Search for a destination..."
+                >
+
+                <button type="button" aria-label="Search">
+                    →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= DESTINATION EXPLORER ================= -->
+
+        <section class="destination-explorer">
+
+
+            <!-- REGIONS SIDEBAR -->
+
+            <aside class="regions-sidebar">
+
+                <h2>EXPLORE BY REGION</h2>
+
+
+                <div class="regions-list">
+
+                    <button class="region-button active"
+                        type="button"
+                        data-region="africa">
+
+                        <span class="region-icon">🌍</span>
+                        <span>Africa</span>
+                        <span class="region-arrow">›</span>
+
+                    </button>
+
+
+                    <button class="region-button"
+                        type="button"
+                        data-region="asia">
+
+                        <span class="region-icon">🏯</span>
+                        <span>Asia</span>
+                        <span class="region-arrow">›</span>
+
+                    </button>
+
+
+                    <button class="region-button"
+                        type="button"
+                        data-region="europe">
+
+                        <span class="region-icon">🏛️</span>
+                        <span>Europe</span>
+                        <span class="region-arrow">›</span>
+
+                    </button>
+
+
+                    <button class="region-button"
+                        type="button"
+                        data-region="north-america">
+
+                        <span class="region-icon">🗽</span>
+                        <span>North America</span>
+                        <span class="region-arrow">›</span>
+
+                    </button>
+
+
+                    <button class="region-button"
+                        type="button"
+                        data-region="south-america">
+
+                        <span class="region-icon">⛰️</span>
+                        <span>South America</span>
+                        <span class="region-arrow">›</span>
+
+                    </button>
+
+
+                    <button class="region-button"
+                        type="button"
+                        data-region="middle-east">
+
+                        <span class="region-icon">🕌</span>
+                        <span>Middle East</span>
+                        <span class="region-arrow">›</span>
+
+                    </button>
+
+
+                    <button class="region-button"
+                        type="button"
+                        data-region="indian-ocean">
+
+                        <span class="region-icon">🏝️</span>
+                        <span>Indian Ocean</span>
+                        <span class="region-arrow">›</span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- Explore More Card -->
+
+                <div class="explore-more-card">
+
+                    <span>YOUR NEXT ADVENTURE</span>
+
+                    <h3>
+                        Explore More
+                        Destinations
+                    </h3>
+
+                    <a href="#featured-destinations">
+                        DISCOVER MORE →
+                    </a>
+
+                </div>
+
+            </aside>
+
+
+            <!-- DESTINATIONS CONTENT -->
+
+            <div class="destinations-content">
+
+
+                <!-- Section Heading -->
+
+                <div class="destinations-heading">
+
+                    <span>HANDPICKED FOR YOU</span>
+
+                    <h2>
+                        Discover Amazing Places
+                    </h2>
+
+                    <p>
+                        Explore extraordinary destinations
+                        and unforgettable experiences.
+                    </p>
+
+                </div>
+
+
+                <!-- Destination Cards -->
+
+                <div class="destinations-cards"
+                    id="featured-destinations">
+
+
+                    <!-- MALDIVES -->
+
+                    <article class="destination-item">
+
+                        <div class="destination-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=900&q=85"
+                                alt="Maldives tropical island"
+                            >
+
+                            <span class="destination-number">
+                                01 / 03
+                            </span>
+
+                        </div>
+
+
+                        <div class="destination-card-info">
+
+                            <span>INDIAN OCEAN</span>
+
+                            <h3>Maldives</h3>
+
+                            <p>
+                                Paradise on Earth
+                            </p>
+
+                            <a href="package.html">
+                                Explore Destination →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- BALI -->
+
+                    <article class="destination-item">
+
+                        <div class="destination-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=85"
+                                alt="Bali tropical landscape"
+                            >
+
+                            <span class="destination-number">
+                                02 / 03
+                            </span>
+
+                        </div>
+
+
+                        <div class="destination-card-info">
+
+                            <span>INDONESIA</span>
+
+                            <h3>Bali</h3>
+
+                            <p>
+                                Nature's Serenity
+                            </p>
+
+                            <a href="package.html">
+                                Explore Destination →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- SANTORINI -->
+
+                    <article class="destination-item">
+
+                        <div class="destination-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?auto=format&fit=crop&w=900&q=85"
+                                alt="Santorini Greece"
+                            >
+
+                            <span class="destination-number">
+                                03 / 03
+                            </span>
+
+                        </div>
+
+
+                        <div class="destination-card-info">
+
+                            <span>GREECE</span>
+
+                            <h3>Santorini</h3>
+
+                            <p>
+                                A Dream in Blue
+                            </p>
+
+                            <a href="package.html">
+                                Explore Destination →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+        
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <p>
+            © 2026 ORIVANA Travel & Tourism.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript File -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

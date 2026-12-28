@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ORIVANA | Package Details</title>
+
+    <meta name="description"
+        content="Discover all the details of your next travel experience with ORIVANA.">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/package-details.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body class="package-details-page">
+
+    <!-- HEADER -->
+
+    <header class="main-header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                ORIVANA
+                <span>TRAVEL & TOURISM</span>
+            </a>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="destinations.html">Destinations</a></li>
+
+                <li><a href="package.html" class="active">Packages</a></li>
+
+                <li><a href="booking.html">Booking</a></li>
+
+            </ul>
+
+            <a href="booking.html" class="nav-button">
+                Book Your Trip
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- PACKAGE HERO -->
+
+        <section class="details-hero" id="detailsHero">
+
+            <div class="details-hero-overlay"></div>
+
+            <div class="details-hero-content">
+
+                <a href="package.html" class="details-back-link">
+                    ← BACK TO ALL PACKAGES
+                </a>
+
+                <span id="heroCountry">DISCOVER THE WORLD</span>
+
+                <h1 id="heroName">Discover Your Destination</h1>
+
+                <p id="heroTagline">
+                    Your unforgettable journey starts here.
+                </p>
+
+                <div class="details-hero-meta">
+
+                    <span id="heroDuration">Travel Experience</span>
+
+                    <span>✈ ORIVANA TRAVEL</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PLACES TO EXPLORE -->
+
+        <section class="details-places-section">
+
+            <div class="details-section-heading">
+
+                <span>DISCOVER THE LOCATION</span>
+
+                <h2>Places to <span>Explore</span></h2>
+
+                <p>
+                    Discover the most beautiful attractions and
+                    unforgettable places in this destination.
+                </p>
+
+            </div>
+
+            <div class="details-places-grid" id="packagePlacesGrid">
+
+                <!-- JavaScript loads attraction cards here -->
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT DESTINATION -->
+
+        <section class="details-about-section">
+
+            <div class="details-about-image">
+
+                <img
+                    id="aboutImage"
+                    src="images/ocean-background.png"
+                    alt="Destination view"
+                >
+
+                <div class="about-image-caption">
+                    <span>EXPLORE WITH ORIVANA</span>
+                    <h3 id="aboutImageName">Your Next Adventure</h3>
+                </div>
+
+            </div>
+
+            <div class="details-about-content">
+
+                <span class="details-small-label">ABOUT THE DESTINATION</span>
+
+                <h2 id="aboutTitle">
+                    Discover Something Extraordinary
+                </h2>
+
+                <p id="aboutDescription">
+                    Explore beautiful places and experience
+                    unforgettable moments.
+                </p>
+
+                <div class="about-information">
+
+                    <div>
+                        <span>BEST TIME TO VISIT</span>
+                        <strong id="aboutBestTime">All Year</strong>
+                    </div>
+
+                    <div>
+                        <span>TRIP DURATION</span>
+                        <strong id="aboutDuration">5 - 7 Days</strong>
+                    </div>
+
+                    <div>
+                        <span>EXPERIENCE</span>
+                        <strong id="aboutExperience">Adventure & Relaxation</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- WHO IS THIS TRIP FOR -->
+
+        <section class="details-suitable-section">
+
+            <div class="details-section-heading">
+
+                <span>FIND YOUR EXPERIENCE</span>
+
+                <h2>Who Is This Trip <span>For?</span></h2>
+
+                <p>
+                    Whether you are traveling alone or with loved ones,
+                    discover an experience that suits your travel style.
+                </p>
+
+            </div>
+
+            <div class="details-suitable-grid" id="suitableGrid">
+
+                <!-- JavaScript loads suitable traveler cards -->
+
+            </div>
+
+        </section>
+
+
+        <!-- ESTIMATED TRIP COST -->
+
+        <section class="details-cost-section">
+
+            <div class="details-cost-heading">
+
+                <span>PLAN YOUR JOURNEY</span>
+
+                <h2>Estimated Trip <span>Cost</span></h2>
+
+                <p>
+                    Get an overview of the estimated expenses
+                    for your travel experience.
+                </p>
+
+            </div>
+
+            <div class="details-cost-card">
+
+                <div class="cost-card-header">
+
+                    <div>
+                        <span>TRAVEL ESTIMATE</span>
+                        <h3 id="costDestinationName">Your Destination</h3>
+                        <p id="costDestinationCountry">Explore the world</p>
+                    </div>
+
+                    <div class="cost-duration">
+                        <span>DURATION</span>
+                        <strong id="costDuration">5 - 7 Days</strong>
+                    </div>
+
+                </div>
+
+                <div class="cost-items">
+
+                    <div class="cost-item">
+                        <span>🏨 Accommodation</span>
+                        <strong id="costAccommodation">--</strong>
+                    </div>
+
+                    <div class="cost-item">
+                        <span>🚕 Transportation</span>
+                        <strong id="costTransport">--</strong>
+                    </div>
+
+                    <div class="cost-item">
+                        <span>🍽 Meals</span>
+                        <strong id="costMeals">--</strong>
+                    </div>
+
+                    <div class="cost-item">
+                        <span>🎟 Activities</span>
+                        <strong id="costActivities">--</strong>
+                    </div>
+
+                    <div class="cost-item">
+                        <span>✈ Other Expenses</span>
+                        <strong id="costOther">--</strong>
+                    </div>
+
+                </div>
+
+                <div class="cost-total">
+
+                    <div>
+                        <span>ESTIMATED TOTAL</span>
+                        <p>Per person</p>
+                    </div>
+
+                    <strong id="costTotal">--</strong>
+
+                </div>
+
+                <p class="cost-note">
+                    * Prices are estimates and may change depending
+                    on travel dates and personal preferences.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOOKING CTA -->
+
+        <section class="details-booking-section">
+
+            <div class="details-booking-content">
+
+                <span>YOUR JOURNEY IS WAITING</span>
+
+                <h2>
+                    Ready to Explore
+                    <span id="bookingCardName">This Destination?</span>
+                </h2>
+
+                <p>
+                    Make your next adventure unforgettable.
+                    Start planning your journey with ORIVANA today.
+                </p>
+
+                <div class="details-booking-bottom">
+
+                    <div>
+                        <span>STARTING FROM</span>
+                        <strong id="bookingCardPrice">--</strong>
+                    </div>
+
+                    <a href="booking.html" id="packageBookButton">
+                        BOOK THIS TRIP →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <p>
+            © 2026 ORIVANA Travel & Tourism.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/script.js"></script>
+    <script src="js/package-details.js"></script>
+
+</body>
+
+</html>
