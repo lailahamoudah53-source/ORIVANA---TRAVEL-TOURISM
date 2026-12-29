@@ -1,4 +1,3 @@
-
 /* ==========================================
    ORIVANA - BOOKING JAVASCRIPT
 ========================================== */
@@ -221,120 +220,44 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
     // ==========================================
-    // 8. BOOKING FORM VALIDATION AND DATABASE
+    // 8. BOOKING FORM VALIDATION (NO DATABASE)
     // ==========================================
 
-  
-// ==========================================
-// 8. BOOKING FORM VALIDATION AND DATABASE
-// ==========================================
+    bookingForm.addEventListener("submit", function (event) {
 
-bookingForm.addEventListener("submit", async function (event) {
+        event.preventDefault();
 
-    event.preventDefault();
+        if (!bookingForm.checkValidity()) {
 
-    if (!bookingForm.checkValidity()) {
-
-        bookingForm.reportValidity();
-        return;
-
-    }
-
-    // Validate dates
-    if (returnDate.value <= departureDate.value) {
-
-        alert("Return date must be after departure date.");
-        returnDate.focus();
-        return;
-
-    }
-
-    // Validate destination
-    if (!destinationSelect.value) {
-
-        alert("Please choose your destination.");
-        destinationSelect.focus();
-        return;
-
-    }
-
-    // Collect form data
-    const formData = new FormData(bookingForm);
-
-    try {
-
-        // Send data to PHP
-        const response = await fetch("booking.php", {
-
-            method: "POST",
-            body: formData
-
-        });
-
-        // Read server response
-        const responseText = await response.text();
-
-        console.log("Server Status:", response.status);
-        console.log("Server Response:", responseText);
-
-        // Convert response to JSON
-        let serverResult;
-
-        try {
-
-            serverResult = JSON.parse(responseText);
-
-        } catch (error) {
-
-            console.error("Invalid JSON:", responseText);
-
-            alert("The server returned an invalid response. Check booking.php.");
-
+            bookingForm.reportValidity();
             return;
 
         }
 
-        if (!response.ok) {
+        // Validate dates
+        if (returnDate.value <= departureDate.value) {
 
-            alert(serverResult.message || "Server error.");
-
+            alert("Return date must be after departure date.");
+            returnDate.focus();
             return;
 
         }
 
-        if (serverResult.success) {
+        // Validate destination
+        if (!destinationSelect.value) {
 
-            // Show success message
-            successMessage.classList.add("show");
-
-            // Display booking ID
-            const messageElement = successMessage.querySelector("p");
-
-            if (messageElement && serverResult.bookingID) {
-
-                messageElement.textContent =
-                    "Your booking has been submitted successfully! Booking ID: " +
-                    serverResult.bookingID;
-
-            }
-
-            console.log("Booking saved successfully!");
-
-        } else {
-
-            alert(serverResult.message || "Booking failed.");
+            alert("Please choose your destination.");
+            destinationSelect.focus();
+            return;
 
         }
 
-    } catch (error) {
+        // Show success message locally
+        successMessage.classList.add("show");
 
-        console.error("Booking Error:", error);
+        console.log("Booking form submitted successfully!");
 
-        alert("Unable to connect to the server. Please try again.");
-
-    }
-
-});
+    });
 
 
     // ==========================================
